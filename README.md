@@ -1,7 +1,7 @@
 # ATS-Fleet-Designer
 
 <img width="1677" height="990" alt="Screenshot 2026-12-19 130432" src="https://github.com/user-attachments/assets/c9872877-2ad0-4238-8d67-6548887e012f" />
-
+^ Sick custom wrap of my buddy J-dub
 
 On Windows 10 or 11 x64, extract the entire ZIP to a writable folder. Double-click Start Fleet Designer.cmd. Wait for the first preview build, then use ATS Fleet Designer.html in an up-to-date Edge or Chrome with hardware acceleration enabled. Keep the folder together. No server, game plugin or login is required.
 
