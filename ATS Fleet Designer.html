@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>ATS Fleet Designer</title><link rel=stylesheet href=studio.css>
+<header><em>///</em> ATS Fleet Designer <small>LOCAL STUDIO</small><span></span><button id=scan>Garage scan</button><button id=help>How to install</button></header>
+<main>
+<aside><h3>01 &nbsp; Vehicle</h3>
+<div class=tabs><button id=trucks>Trucks</button><button id=cars>Cars</button><button id=trailers>Trailers</button></div>
+<label id=sourceRow>Source<select id=source><option value=all>All vehicles</option><option value=mods>Mods only</option><option value=stock>Game &amp; DLC</option></select></label>
+<label>Model<select id=brand></select></label><label>Configuration<select id=trim></select></label>
+<div class=row><button id=prev aria-label="Previous vehicle">←</button><output id=count></output><button id=next aria-label="Next vehicle">→</button></div>
+<hr><h3>02 &nbsp; Artwork</h3>
+<button id=drop><canvas width=340 height=166 id=thumb></canvas><b>Drop an image or browse</b><small>PNG · JPG · WEBP</small></button><input hidden type=file accept="image/png,image/jpeg,image/webp" id=file>
+<p id=artname>Sample design · High Desert</p>
+<button id=sample>Restore sample</button></aside>
+<section><div id=heading><small id=type></small><h1 id=title></h1><div id=subtitle></div></div><canvas id=view></canvas><div id=busy>Opening garage…</div><div id=cam><div id=angles></div><p>Drag to orbit &nbsp; · &nbsp; Scroll to zoom &nbsp; · &nbsp; Double-click to reset</p></div></section>
+<aside><h3>03 &nbsp; Wrap layout</h3><label>Projection<select id=mode><option>Stretch to panels</option><option>Panoramic</option><option>Repeat pattern</option><option>Mirror sides</option><option>Fit artwork</option><option selected>Fill without stretching</option></select></label><p id=hint></p>
+<label>Scale <output id=sz></output><input id=scale type=range min=25 max=350 value=100></label>
+<label>Horizontal <output id=hx></output><input id=x type=range min=-100 max=100 value=0></label>
+<label>Vertical <output id=vy></output><input id=y type=range min=-100 max=100 value=0></label>
+<div class=row>Base paint<input type=color id=base value=#123044></div>
+<button id=reset>Reset placement</button>
+<hr><h3>04 &nbsp; Export</h3><label>Paint job name<input id=name maxlength=45 value="High Desert"></label>
+<label>Include<select id=scope><option value=fleet>All supported vehicles</option><option value=one>Current vehicle only</option></select></label>
+<label>Texture size<select id=res><option value=1024>1024 × 1024 · Faster</option><option value=2048 selected>2048 × 2048</option><option value=4096>4096 × 4096</option></select></label>
+<p id=note></p><button class=primary id=save disabled>Download .scs ↓</button><p id=message role=status></p></aside>
+</main>
+<dialog id=packing><h2>Building your fleet</h2><progress id=progress style="width:100%;accent-color:var(--mint)"></progress><p id=status></p><button id=cancel>Cancel</button></dialog>
+<dialog id=instructions><h2>Install a paint job</h2>
+<p>Close ATS. Move the exported <strong>.scs</strong> file into <strong>Documents → American Truck Simulator → mod</strong>. Create the mod folder if needed. Leave the file packed.</p>
+<p>Enable the wrap in Mod Manager, confirm changes and visit the paint shop with a supported truck, car or owned trailer.</p>
+<h3>Playing Convoy with friends?</h3>
+<p>Send everyone the same <strong>.scs</strong> file, including the host. Each player needs to install and enable it to see your wrap. They can keep their own paint jobs. For a modded vehicle, they also need the matching vehicle mod. Convoy won’t send a local mod for you.</p>
+<p>If you update your wrap, share the new file and have everyone replace the old copy before joining.</p>
+<p>Fleet Designer is an independent tool. The preview uses stock parts and studio lighting. Check the fit in the paint shop before buying.</p><form method=dialog><button class=primary>Got it</button></form></dialog>
+<dialog id=info><h2>Garage scan</h2><p id=stats></p><div id=reports></div><h3>Refresh vehicles</h3><p>After installing a vehicle or DLC, run <strong>Start Fleet Designer.cmd</strong> again. The launcher checks the ATS mod folder and Steam Workshop. It scans installed files, regardless of your active profile.</p><p>Only drivable cars, trucks and owned trailer bodies with compatible models can be previewed. Some cars are listed under Trucks. Locked packages, traffic vehicles and some custom materials are unsupported.</p><form method=dialog><button class=primary>Close</button></form></dialog>
+<script src=scan.js></script><script src=catalog.js></script><script src=render.js></script><script src=pack.js></script><script src=fleet.js></script><script src=studio.js></script></html>
