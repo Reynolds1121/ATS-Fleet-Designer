@@ -8,7 +8,7 @@ with zipfile.ZipFile(b,'w',zipfile.ZIP_DEFLATED) as std:
   std.write(path,path.relative_to(lib).as_posix())
 out=Path('Share');out.mkdir(exist_ok=True)
 with zipfile.ZipFile(out/'ATS-Fleet-Designer-Windows.zip','w',zipfile.ZIP_DEFLATED) as z:
- for filename in ['ATS Fleet Designer.html','studio.js','fleet.js','render.js','pack.js','studio.css','README.txt','catalog.py','library.py','launcher.py','mods.py','Start Fleet Designer.cmd']:
+ for filename in ['ATS Fleet Designer.html','studio.js','layers.js','fleet.js','render.js','pack.js','studio.css','README.txt','catalog.py','library.py','launcher.py','mods.py','Start Fleet Designer.cmd']:
   z.write(filename)
  for f in ['python.exe','python312.dll','LICENSE.txt']:z.write(py/f,'Runtime/'+f)
  z.writestr('Runtime/python312.zip',b.getvalue())

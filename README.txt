@@ -2,13 +2,15 @@ ATS Fleet Designer
 
 On Windows 10 or 11 x64, extract the entire ZIP to a writable folder. Double-click Start Fleet Designer.cmd. Wait for the first preview build, then use ATS Fleet Designer.html in an up-to-date Edge or Chrome with hardware acceleration enabled. Keep the folder together. No server, game plugin or login is required.
 
-1. Drop a PNG, JPG or WebP anywhere on the page. Transparent areas show the base paint.
-2. Pick Trucks, Cars or Trailers, then a model and configuration. The arrows cycle through the selected category with the same artwork and placement.
-3. Drag to orbit. Scroll to zoom. Use Left, Right, Front, Rear and Roof to check alignment. Double-click to reset the camera.
-4. Choose a layout and adjust scale and position. Reset placement restores the default layout.
-5. Name the wrap. Leave All supported vehicles selected and click Export fleet .scs. Choose a location if prompted and keep the tab open until it finishes. One file covers supported vehicles detected on your computer. Each uses the same image and placement. Choose Current vehicle only to export just one.
+1. Pick a truck, car or trailer. Drop a PNG, JPG or WebP on the preview to replace the sample wrap.
+2. Drop more images or click Text to add up to 10 layers total. Pick a layer on the left to edit it on the right. Use the arrows to change which layer sits on top.
+3. Choose a straight camera view and click Move artwork. Drag your design into place. Use Show on to choose which faces get that layer. Adjust scale, rotation and opacity, or expand the extra controls to crop and resize each axis.
+4. Right-drag on the preview to orbit while Move artwork stays selected. Left-drag to keep adjusting your layer. Scroll to zoom. Double-click in Orbit to reset the camera.
+5. The fleet shares one design. Click Customize this vehicle to give the selected configuration its own copy. Later fleet edits won't change that copy.
+6. Save project downloads an editable .fleet file. Drop it back onto the page to resume editing. It contains your source images, including cropped and hidden artwork. Share the exported .scs with friends instead.
+7. Click Export .scs and name your paint job. Export the whole fleet in one file or just the current vehicle. Keep the tab open until it finishes.
 
-Fill without stretching preserves the image proportions and crops edges to cover each panel. Stretch to panels stretches the image across each face. Mirror sides reflects the opposite side, including any lettering. Panoramic runs a wide image around the vertical faces. Repeat pattern tiles a design. Fit artwork keeps its proportions with extra space filled in the base paint.
+Use Fit artwork for lettering and logos. Fill without stretching crops the edges to cover each face. Mirror sides flips lettering too. Wraps are static. GIFs aren't supported.
 
 Fleet exports use 2048 textures by default. Choose 1024 for a faster test. 4096 is available for single vehicles. Keep the .scs file intact. Enable only one copy of a given design to avoid overlapping paint jobs. A design name and vehicle configuration identify a paint job. Use a different name to keep two versions.
 
@@ -35,3 +37,7 @@ Run Start Fleet Designer.cmd again after an ATS update or DLC change. For a manu
 Runtime
 
 Includes a minimal Python 3.12 Windows runtime. Its license is in Runtime/LICENSE.txt. The launcher uses only the standard library. No SCS game content is bundled.
+
+Uninstall
+
+Keep any .fleet projects you want. Close the designer and delete its extracted folder. To remove a paint job, disable it in Mod Manager and remove its .scs from the mod folder.

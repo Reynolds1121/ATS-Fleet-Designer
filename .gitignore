@@ -1,0 +1,10 @@
+/Garage/
+/Runtime/
+/Share/
+/catalog.js
+/scan.js
+/garage-state.json
+/build.log
+__pycache__/
+*.fleet
+*.scs

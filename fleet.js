@@ -58,7 +58,7 @@ async function fleetZip(title,size,writer,progress,stop){
  new Uint8Array(d.buffer,6,26).set(new Uint8Array(h.buffer,4));d.setUint32(42,pos,true);
  await send(new Blob([h,name,payload]));directory.push(d,name);pos+=30+name.length+len;dirSize+=46+name.length
  }
- for(const [path,data] of metadata(title+' - Full Fleet',supported.length+' truck and trailer configurations'))await add(path,data);
+ for(const [path,data] of metadata(title+' - Full Fleet',supported.length+' vehicle configurations'))await add(path,data);
  let done=0;
  for(const m of supported){
  stop();progress(++done,m);
@@ -82,12 +82,12 @@ function exportOptions(){
  $('save').disabled=lock||scene?.model!==fleet[index]||(!all&&!paint);
  $('save').textContent=all?'Export fleet .scs':'Download .scs ↓';
  $('note').className=paint?'':'warn';
- $('note').textContent=(paint?'':'This configuration is view only. ')+(all?'One mod for '+supported.length+' configurations. Uses your current layout on every paintable model.':'Selected configuration only.');
+ $('note').textContent=(paint?'':'This configuration is view only. ')+(all?'One mod for '+supported.length+' configurations. Includes any individual vehicle edits.':'Selected configuration only.');
  $('res').options[2].disabled=all;
  if(all&&$('res').value==='4096')$('res').value='2048'
 }
 async function saveDesign(){
- if(lock||$('save').disabled)return;
+ if(lock||reading||$('save').disabled)return;
  const all=$('scope').value==='fleet',size=+$('res').value,title=jobTitle();
  let writer,cancel=false,result='',started=false;
  const original=index,oldZoom=zoom;

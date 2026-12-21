@@ -13,7 +13,7 @@
 
 ATS Fleet Designer is completely portable. Everything runs locally and stays inside the extracted folder.
 
-1. Download and extract the entire ZIP.
+1. Download [ATS-Fleet-Designer-Windows.zip](https://github.com/Reynolds1121/ATS-Fleet-Designer/releases/latest/download/ATS-Fleet-Designer-Windows.zip) and extract the entire ZIP.
 2. Double-click `Start Fleet Designer.cmd`.
 3. Allow the program to scan your game files and build your vehicle previews.
 4. The designer will open in your browser.
@@ -22,13 +22,14 @@ Python is included. No additional installation, account or game plugin is requir
 
 ## Creating a Wrap
 
-1. Drag and drop a PNG, JPG or WebP image anywhere on the page.
-2. Select Trucks, Cars or Trailers and choose your configuration.
-3. Drag to rotate, scroll to zoom and double-click to reset the camera.
-4. Adjust the scale, position, layout and base paint color.
-5. Name your wrap and export it.
+1. Pick a truck, car or trailer and drop a PNG, JPG or WebP onto the preview. The first image replaces the sample wrap.
+2. Drop in more images or click **Text**. You can use up to 10 layers per design.
+3. Select a layer on the left. Use **Show on** to choose where it appears. Adjust rotation, size, position, crop and opacity on the right.
+4. Select **Move artwork**. Left-drag to position your layer and right-drag to look around the vehicle. Scroll to zoom.
+5. Click **Customize this vehicle** if a particular configuration needs its own layout. It gets a separate copy of the fleet design.
+6. Click **Export .scs** and name your wrap. Export the entire fleet in one file or just the current vehicle.
 
-You can export your entire fleet as one .scs file or select an individual vehicle.
+Use **Save project** to keep an editable `.fleet` file. Drop it onto the designer to pick up where you left off. Projects contain your original images, including hidden layers and cropped areas. Share the `.scs` file with your Convoy group.
 
 ## Wrap Layouts
 
@@ -113,7 +114,7 @@ Vehicle previews are generated using your own installation of American Truck Sim
 
 ## Uninstalling
 
-Close Fleet Designer and delete the extracted folder. That's it.
+Save any projects you want to keep outside the extracted folder. Close Fleet Designer and delete the folder.
 
 All generated vehicle previews are stored inside that folder.
 
